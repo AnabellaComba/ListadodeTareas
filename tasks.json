@@ -1,0 +1,16 @@
+[
+  {
+    "id": "5e32360b-dfb0-4b83-8dbc-edf69854ac97",
+    "title": "Hacer proyecto de Biblioteca",
+    "description": "",
+    "dueDate": "2025-12-12",
+    "status": "PENDING"
+  },
+  {
+    "id": "d3234909-b915-4cc1-8bb5-992d893f6a64",
+    "title": "Dibujar con Tableta Grafica",
+    "description": "",
+    "dueDate": "2025-12-31",
+    "status": "PENDING"
+  }
+]
